@@ -1,0 +1,125 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# Build files
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# IDEs & EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# DATABASE FILES
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# LOGS & TEMPORARY FILES
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+
+# ==========================================
+# UPLOADED FILES
+# ==========================================
+uploads/
+
+# ==========================================
+# MODEL CACHES & WEIGHTS
+# ==========================================
+models/cache/
+.cache/
+huggingface_cache/
+
+# ==========================================
+# FRONTEND / NODE.JS
+# ==========================================
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Keep package lock files tracked
+# package-lock.json should NOT be ignored
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# VECTOR DATABASES
+# ==========================================
+chroma_data/
+vector_db/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# PYTHON TYPE CHECKERS
+# ==========================================
+.mypy_cache/
+.pyright/
+.ruff_cache/

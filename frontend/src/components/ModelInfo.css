@@ -1,0 +1,152 @@
+.model-info {
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #646cff;
+  margin-bottom: 1rem;
+}
+
+.info-card {
+  background-color: rgba(100, 108, 255, 0.05);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(100, 108, 255, 0.2);
+}
+
+.status-label {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.status-ready {
+  background-color: rgba(52, 199, 89, 0.15);
+  color: #51cf66;
+}
+
+.status-warning {
+  background-color: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.status-error {
+  background-color: rgba(255, 59, 48, 0.15);
+  color: #ff6b6b;
+}
+
+.status-unknown {
+  background-color: rgba(100, 108, 255, 0.15);
+  color: #9ba3ff;
+}
+
+.model-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.detail-label {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+}
+
+.detail-value {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.95rem;
+  font-family: 'Courier New', monospace;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: rgba(255, 59, 48, 0.1);
+  border: 1px solid rgba(255, 59, 48, 0.3);
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
+
+.error-icon {
+  font-size: 1.2rem;
+}
+
+.info-note {
+  padding: 1rem;
+  background-color: rgba(100, 108, 255, 0.1);
+  border-left: 3px solid #646cff;
+  border-radius: 6px;
+}
+
+.info-note strong {
+  display: block;
+  color: #646cff;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.info-note p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.loading-box,
+.error-box {
+  padding: 2rem;
+  text-align: center;
+  background-color: rgba(100, 108, 255, 0.05);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (prefers-color-scheme: light) {
+  .status-label,
+  .detail-value {
+    color: rgba(0, 0, 0, 0.9);
+  }
+
+  .detail-label {
+    color: rgba(0, 0, 0, 0.7);
+  }
+
+  .info-note p {
+    color: rgba(0, 0, 0, 0.8);
+  }
+
+  .loading-box,
+  .error-box {
+    color: rgba(0, 0, 0, 0.8);
+  }
+}

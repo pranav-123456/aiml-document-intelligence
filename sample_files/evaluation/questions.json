@@ -1,0 +1,304 @@
+{
+  "evaluation_questions": [
+    {
+      "id": 1,
+      "question": "What is backpropagation and how does it work in neural networks?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "algorithm",
+        "gradient",
+        "chain rule",
+        "backward",
+        "weights"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 2", "SECTION 2"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 2,
+      "question": "What are the main causes of overfitting in neural networks?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "model complexity",
+        "insufficient training data",
+        "training too long",
+        "parameters"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 4", "SECTION 4"]
+        }
+      ],
+      "difficulty": "easy",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 3,
+      "question": "Explain how self-attention works in the Transformer architecture.",
+      "answerable": true,
+      "expected_answer_contains": [
+        "sequence attends to itself",
+        "queries",
+        "keys",
+        "values",
+        "attention weights"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 3", "SECTION 3"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 4,
+      "question": "What techniques can be used to prevent overfitting, and how do they work?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "regularization",
+        "dropout",
+        "early stopping",
+        "data augmentation"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 6", "SECTION 6", "PAGE 7", "SECTION 7"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": true,
+      "note": "Answer requires information from multiple sections"
+    },
+    {
+      "id": 5,
+      "question": "Why do Transformers use positional encodings?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "attention has no notion of position",
+        "sequence order",
+        "sinusoidal functions"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 6", "SECTION 6"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 6,
+      "question": "What is the bias-variance tradeoff and how does it relate to overfitting?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "bias",
+        "variance",
+        "underfitting",
+        "overfitting",
+        "model complexity"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 8", "SECTION 8"]
+        }
+      ],
+      "difficulty": "hard",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 7,
+      "question": "What are the advantages of the Transformer architecture over RNNs?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "parallelization",
+        "long-range dependencies",
+        "attention",
+        "sequential processing"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 9", "SECTION 9", "PAGE 1", "SECTION 1"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": true,
+      "note": "Requires comparing information from introduction and advantages section"
+    },
+    {
+      "id": 8,
+      "question": "How does multi-head attention work and why is it useful?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "multiple attention operations",
+        "parallel",
+        "different subspaces",
+        "different relationships"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 5", "SECTION 5"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 9,
+      "question": "What is the role of convolutional neural networks in modern language models?",
+      "answerable": false,
+      "reason": "not_in_documents",
+      "note": "CNNs are mentioned briefly as being abandoned in Transformers, but their role in language models is not discussed",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "question": "How can you detect if a neural network is overfitting?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "validation data",
+        "training loss decreases",
+        "validation loss increases",
+        "gap between training and test"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 5", "SECTION 5"]
+        }
+      ],
+      "difficulty": "easy",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 11,
+      "question": "What are the three components computed in an attention mechanism?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "queries",
+        "keys",
+        "values"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 2", "SECTION 2"]
+        }
+      ],
+      "difficulty": "easy",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 12,
+      "question": "What is dropout and how does it prevent overfitting?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "randomly deactivates",
+        "neurons",
+        "training step",
+        "distributed representations"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 6", "SECTION 6"]
+        }
+      ],
+      "difficulty": "easy",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 13,
+      "question": "What is the computational complexity of self-attention and why is it a problem?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "O(n²)",
+        "sequence length",
+        "long sequences",
+        "quadratic"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 10", "SECTION 10"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 14,
+      "question": "How does batch normalization help with model training?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "normalize",
+        "zero mean",
+        "unit variance",
+        "stabilizes training"
+      ],
+      "expected_sources": [
+        {
+          "document": "neural_networks_overfitting.txt",
+          "sections": ["PAGE 7", "SECTION 7"]
+        }
+      ],
+      "difficulty": "medium",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 15,
+      "question": "What are some variants of the Transformer architecture and what are they used for?",
+      "answerable": true,
+      "expected_answer_contains": [
+        "BERT",
+        "GPT",
+        "encoder",
+        "decoder"
+      ],
+      "expected_sources": [
+        {
+          "document": "attention_transformers.txt",
+          "sections": ["PAGE 11", "SECTION 11"]
+        }
+      ],
+      "difficulty": "easy",
+      "requires_multiple_sources": false
+    },
+    {
+      "id": 16,
+      "question": "What is transfer learning and how is it applied to reinforcement learning?",
+      "answerable": false,
+      "reason": "not_in_documents",
+      "note": "Transfer learning is mentioned briefly in context of Transformers, but reinforcement learning is not discussed",
+      "difficulty": "hard"
+    }
+  ],
+  "metadata": {
+    "total_questions": 16,
+    "answerable_questions": 14,
+    "unanswerable_questions": 2,
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 9,
+      "hard": 2
+    },
+    "documents_covered": [
+      "neural_networks_overfitting.txt",
+      "attention_transformers.txt"
+    ],
+    "purpose": "Evaluation dataset for testing retrieval quality, answer accuracy, and citation correctness in the ResearchMate AI system"
+  }
+}

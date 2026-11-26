@@ -1,0 +1,282 @@
+.similarity-experiment {
+  margin-bottom: 2rem;
+}
+
+.experiment-card {
+  background-color: rgba(100, 108, 255, 0.05);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.experiment-intro {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: rgba(100, 108, 255, 0.08);
+  border-radius: 8px;
+}
+
+.experiment-intro p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.btn-example {
+  padding: 0.6rem 1.2rem;
+  background-color: rgba(100, 108, 255, 0.2);
+  border: 1px solid rgba(100, 108, 255, 0.4);
+  border-radius: 6px;
+  color: #9ba3ff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-example:hover {
+  background-color: rgba(100, 108, 255, 0.3);
+  border-color: rgba(100, 108, 255, 0.6);
+}
+
+.label-hint {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 400;
+}
+
+.btn-experiment {
+  width: 100%;
+  padding: 0.85rem;
+  background-color: #646cff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-experiment:hover:not(:disabled) {
+  background-color: #535bf2;
+  transform: translateY(-1px);
+}
+
+.btn-experiment:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result-section {
+  border-top: 1px solid rgba(100, 108, 255, 0.2);
+  padding-top: 1.5rem;
+}
+
+.result-section h3 {
+  color: #646cff;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.similarity-matrix {
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.matrix-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  border-bottom: 1px solid rgba(100, 108, 255, 0.1);
+}
+
+.matrix-row:last-child {
+  border-bottom: none;
+}
+
+.matrix-cell {
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+}
+
+.header-cell {
+  background-color: rgba(100, 108, 255, 0.15);
+  font-weight: 600;
+  color: #646cff;
+  font-size: 0.9rem;
+}
+
+.label-cell {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.score-cell {
+  justify-content: center;
+}
+
+.score-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.expected-cell {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.85rem;
+}
+
+.analysis-box {
+  padding: 1.25rem;
+  background-color: rgba(100, 108, 255, 0.08);
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.analysis-box h4 {
+  color: #646cff;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.analysis-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.stat-value {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.conclusion {
+  padding: 1rem;
+  background-color: rgba(100, 108, 255, 0.1);
+  border-left: 3px solid #646cff;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.conclusion strong {
+  color: #646cff;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.conclusion {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.learning-box {
+  padding: 1.25rem;
+  background-color: rgba(52, 199, 89, 0.08);
+  border: 1px solid rgba(52, 199, 89, 0.2);
+  border-radius: 8px;
+}
+
+.learning-box h4 {
+  color: #51cf66;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.learning-item {
+  margin-bottom: 1rem;
+}
+
+.learning-item:last-child {
+  margin-bottom: 0;
+}
+
+.learning-item strong {
+  display: block;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.learning-item p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: light) {
+  .experiment-intro p {
+    color: rgba(0, 0, 0, 0.85);
+  }
+
+  .label-hint {
+    color: rgba(0, 0, 0, 0.5);
+  }
+
+  .label-cell {
+    color: rgba(0, 0, 0, 0.9);
+  }
+
+  .expected-cell {
+    color: rgba(0, 0, 0, 0.7);
+  }
+
+  .stat-label {
+    color: rgba(0, 0, 0, 0.8);
+  }
+
+  .conclusion,
+  .learning-item strong {
+    color: rgba(0, 0, 0, 0.9);
+  }
+
+  .learning-item p {
+    color: rgba(0, 0, 0, 0.8);
+  }
+}
+
+@media (max-width: 768px) {
+  .matrix-row {
+    grid-template-columns: 1fr;
+  }
+
+  .matrix-cell {
+    justify-content: flex-start;
+  }
+
+  .header-cell {
+    display: none;
+  }
+
+  .score-cell {
+    justify-content: flex-start;
+  }
+
+  .stat-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+}

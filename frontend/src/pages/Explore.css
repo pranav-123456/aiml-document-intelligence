@@ -1,0 +1,93 @@
+.explore-intro {
+  margin-bottom: 2rem;
+  padding: 1.25rem;
+  background-color: rgba(100, 108, 255, 0.08);
+  border-left: 3px solid #646cff;
+  border-radius: 8px;
+}
+
+.explore-intro p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.tabs-container {
+  background-color: rgba(100, 108, 255, 0.03);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  background-color: rgba(100, 108, 255, 0.08);
+  border-bottom: 1px solid rgba(100, 108, 255, 0.2);
+  overflow-x: auto;
+}
+
+.tab {
+  flex: 1;
+  min-width: 150px;
+  padding: 1rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(100, 108, 255, 0.1);
+}
+
+.tab.active {
+  color: #646cff;
+  border-bottom-color: #646cff;
+  background-color: rgba(100, 108, 255, 0.05);
+}
+
+.tab-content {
+  padding: 2rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .explore-intro p {
+    color: rgba(0, 0, 0, 0.85);
+  }
+
+  .tab {
+    color: rgba(0, 0, 0, 0.6);
+  }
+
+  .tab:hover {
+    color: rgba(0, 0, 0, 0.9);
+  }
+
+  .tab.active {
+    color: #646cff;
+  }
+}
+
+@media (max-width: 768px) {
+  .tabs {
+    justify-content: flex-start;
+  }
+
+  .tab {
+    flex: 0 0 auto;
+    min-width: 120px;
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .tab-content {
+    padding: 1.5rem 1rem;
+  }
+}

@@ -1,0 +1,38 @@
+# ResearchMate AI - Backend Dependencies
+# Python 3.11 (3.12 acceptable as fallback, never 3.13)
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Data Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# CORS
+fastapi-cors==0.0.6
+
+# File Upload & Processing (Stage 2)
+python-magic-bin==0.4.14  # File type detection (Windows binary included)
+PyMuPDF==1.23.8  # PDF text extraction with page numbers
+
+# Embeddings (Stage 3)
+sentence-transformers==2.3.1  # Text embedding models
+torch==2.4.1  # PyTorch for model inference (CPU version) - Updated for transformers 4.57 compatibility
+numpy==1.24.4  # Numerical operations for vectors
+
+# Vector Database (Stage 4)
+chromadb==0.4.22  # Vector database for semantic search

@@ -1,0 +1,83 @@
+.document-upload {
+  margin-bottom: 2rem;
+}
+
+.upload-zone {
+  border: 2px dashed rgba(100, 108, 255, 0.4);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: rgba(100, 108, 255, 0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-zone:hover {
+  border-color: rgba(100, 108, 255, 0.6);
+  background-color: rgba(100, 108, 255, 0.1);
+}
+
+.upload-zone.dragging {
+  border-color: #646cff;
+  background-color: rgba(100, 108, 255, 0.15);
+  transform: scale(1.02);
+}
+
+.upload-zone.uploading {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
+
+.upload-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.5rem;
+}
+
+.upload-subtext {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.upload-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.upload-message.error {
+  background-color: rgba(255, 59, 48, 0.1);
+  border: 1px solid rgba(255, 59, 48, 0.3);
+  color: #ff6b6b;
+}
+
+.upload-message.success {
+  background-color: rgba(52, 199, 89, 0.1);
+  border: 1px solid rgba(52, 199, 89, 0.3);
+  color: #51cf66;
+}
+
+.message-icon {
+  font-size: 1.2rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .upload-text {
+    color: rgba(0, 0, 0, 0.9);
+  }
+
+  .upload-subtext {
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
